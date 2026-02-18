@@ -6,12 +6,19 @@
 </head>
 <body>
 
-<h2>Prediction Result</h2>
+<div class="container">
+    <div class="card">
+        <h1>Prediction Result</h1>
+        <p class="subtitle">Here is the predicted product category</p>
 
-<p><strong>Predicted Product Category:</strong></p>
-<h1>{{ prediction }}</h1>
+        <p><strong>Predicted Category:</strong></p>
+        <h2>{{ prediction }}</h2>
 
-<a href="/">Predict Another</a>
+        <button onclick="window.location.href='/'">Predict Another</button>
+
+        <p class="footer-text">Powered by your ML model</p>
+    </div>
+</div>
 
 </body>
 </html>
