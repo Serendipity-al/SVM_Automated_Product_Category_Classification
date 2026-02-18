@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Product Category Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>📦 AI Product Classifier</h1>
+        <p class="subtitle">
+            Predict product category using <b>SVM Machine Learning</b>
+        </p>
+
+        <form action="/predict" method="post">
+            <div class="input-group">
+                <label>Profit</label>
+                <input type="number" step="any" name="profit" required>
+            </div>
+
+            <div class="input-group">
+                <label>Revenue</label>
+                <input type="number" step="any" name="revenue" required>
+            </div>
+
+            <div class="input-group">
+                <label>Unit Price</label>
+                <input type="number" step="any" name="unit_price" required>
+            </div>
+
+            <div class="input-group">
+                <label>Quantity</label>
+                <input type="number" step="any" name="quantity" required>
+            </div>
+
+            <div class="input-group">
+                <label>Cost Price</label>
+                <input type="number" step="any" name="cost_price" required>
+            </div>
+
+            <div class="input-group">
+                <label>Order Month (1–12)</label>
+                <input type="number" min="1" max="12" name="order_month" required>
+            </div>
+
+            <button type="submit"> Predict Category</button>
+        </form>
+
+        <p class="footer-text">
+            Built with Flask · SVM · Scikit-Learn
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
